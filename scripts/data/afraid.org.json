@@ -233248,5 +233248,35 @@
     "domain": "100040.xyz",
     "age": "0 days ago (12/07/2026)",
     "retrievedAt": "2026-12-07T21:07:59.262Z"
+  },
+  {
+    "id": "922728",
+    "domain": "isidis.ru",
+    "age": "4847 days ago (08/30/2013)",
+    "retrievedAt": "2026-12-08T21:06:24.365Z"
+  },
+  {
+    "id": "1484203",
+    "domain": "72745.com",
+    "age": "28 days ago (11/10/2026)",
+    "retrievedAt": "2026-12-08T21:08:08.411Z"
+  },
+  {
+    "id": "1485235",
+    "domain": "dotapp.gr",
+    "age": "4 days ago (12/04/2026)",
+    "retrievedAt": "2026-12-08T21:08:28.416Z"
+  },
+  {
+    "id": "1481827",
+    "domain": "icecube.cl",
+    "age": "87 days ago (09/12/2026)",
+    "retrievedAt": "2026-12-08T21:08:28.420Z"
+  },
+  {
+    "id": "1485363",
+    "domain": "impactfagaras.ro",
+    "age": "0 days ago (12/07/2026)",
+    "retrievedAt": "2026-12-08T21:08:32.417Z"
   }
 ]
